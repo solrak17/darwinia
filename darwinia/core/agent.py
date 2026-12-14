@@ -11,6 +11,10 @@ from dataclasses import dataclass
 from typing import List, Optional
 from .dna import AgentDNA
 from .types import TradeAction, Signal, Position, TradeResult
+import os  # arena-patch
+
+FEE_RATE = float(os.getenv('DARWINIA_FEE', '0.001'))  # arena-patch: comisión por lado
+LONG_ONLY = os.getenv('DARWINIA_LONG_ONLY', '1') == '1'  # arena-patch: spot, sin cortos
 
 
 @dataclass
@@ -62,7 +66,7 @@ class TradingAgent:
             elif action == TradeAction.SELL:
                 if self.state.position and self.state.position.direction == 'long':
                     self._close_position(candles[i])
-                if self.state.position is None:
+                if self.state.position is None and not LONG_ONLY:  # arena-patch
                     self._open_position(candles[i], 'short')
                     opened_this_candle = True
 
@@ -208,12 +212,12 @@ class TradingAgent:
         )
         self.state.cash -= size * price
 
-    def _close_position(self, candle: np.ndarray):
+    def _close_position(self, candle: np.ndarray, price: float = None):
         """Close current position and record result."""
         if self.state.position is None:
             return
 
-        price = candle[4]
+        price = candle[4] if price is None else price  # arena-patch: precio de salida explícito
         pos = self.state.position
 
         if pos.direction == 'long':
@@ -222,6 +226,10 @@ class TradingAgent:
         else:
             pnl = (pos.entry_price - price) * pos.size
             pnl_pct = (pos.entry_price - price) / pos.entry_price
+
+        fees = (pos.entry_price + price) * pos.size * FEE_RATE  # arena-patch: entrada + salida
+        pnl -= fees
+        pnl_pct -= 2 * FEE_RATE
 
         self.state.cash += pos.size * pos.entry_price + pnl
         self.state.trade_history.append(TradeResult(
@@ -241,17 +249,19 @@ class TradingAgent:
             return
 
         pos = self.state.position
-        current_price = candle[4]
-
-        if pos.direction == 'long':
-            pnl_pct = (current_price - pos.entry_price) / pos.entry_price
-        else:
-            pnl_pct = (pos.entry_price - current_price) / pos.entry_price
-
         sl = self.dna.stop_loss_pct * 0.2 + 0.01  # [1%, 21%]
         tp = self.dna.take_profit_pct * 0.5 + 0.01  # [1%, 51%]
-
-        if pnl_pct <= -sl:
-            self._close_position(candle)
-        elif pnl_pct >= tp:
-            self._close_position(candle)
+        open_, high, low = candle[1], candle[2], candle[3]
+        # arena-patch: stops con máximo/mínimo de la vela; si se tocan los dos, gana el stop (pesimista)
+        if pos.direction == 'long':
+            stop_px, tp_px = pos.entry_price * (1 - sl), pos.entry_price * (1 + tp)
+            if low <= stop_px:
+                self._close_position(candle, price=min(stop_px, open_))
+            elif high >= tp_px:
+                self._close_position(candle, price=max(tp_px, open_))
+        else:
+            stop_px, tp_px = pos.entry_price * (1 + sl), pos.entry_price * (1 - tp)
+            if high >= stop_px:
+                self._close_position(candle, price=max(stop_px, open_))
+            elif low <= tp_px:
+                self._close_position(candle, price=min(tp_px, open_))

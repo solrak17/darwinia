@@ -12,6 +12,9 @@ Fitness is NOT just PnL. It's a composite of:
 import numpy as np
 from typing import List
 from ..core.types import TradeResult, FitnessScore
+import os  # arena-patch
+
+MIN_TRADES = int(os.getenv('DARWINIA_MIN_TRADES', '10'))  # arena-patch
 
 
 class FitnessEvaluator:
@@ -59,6 +62,9 @@ class FitnessEvaluator:
             (1 - max_dd) * 0.15 +
             survival_bonus * 0.10
         )
+        # arena-patch: pocas operaciones = suerte, no habilidad
+        if len(trades) < MIN_TRADES:
+            composite -= 0.5 * (MIN_TRADES - len(trades)) / MIN_TRADES
 
         return FitnessScore(
             total_pnl=total_pnl,

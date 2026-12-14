@@ -1,0 +1,3349 @@
+{
+  "generation": 31,
+  "champion_fitness": 0.4354864484312566,
+  "avg_fitness": 0.20704382208153185,
+  "min_fitness": -0.331987851677558,
+  "max_fitness": 0.4354864484312566,
+  "genetic_diversity": 0.7423193961699485,
+  "population": [
+    {
+      "id": "af9766eb",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20006090451032504,
+        "weight_volume": 0.521805586304275,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.5365380780623941,
+        "weight_trend": 0.4849151849100706,
+        "entry_threshold": 0.2352644878122222,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 0.9178807037481482,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.0,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.6030632891092625,
+        "patience": 0.3733935204888179,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.9250209388154824,
+        "memory_length": 0.0,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "01c29f35",
+        "83dfce6d"
+      ],
+      "mutation_log": [
+        "Gen30: weight_price_momentum 0.269->0.200",
+        "Gen30: entry_threshold 0.225->0.235"
+      ],
+      "fitness": 0.2557699990493627,
+      "birth_time": "2026-11-20T10:26:20.880203+00:00"
+    },
+    {
+      "id": "781ed0e6",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.11169191260968536,
+        "weight_volume": 0.6070291407735665,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.5444523786577006,
+        "weight_trend": 0.18912150027478922,
+        "entry_threshold": 0.17523015680523124,
+        "exit_threshold": 0.5960561466488677,
+        "stop_loss_pct": 0.8663010455279829,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.26127810071428903,
+        "time_horizon": 0.18638526634990488,
+        "contrarian_bias": 0.6030632891092625,
+        "patience": 0.3797797136134333,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.604853541970715,
+        "memory_length": 0.0,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "b0ab42d8",
+        "3c9e61de"
+      ],
+      "mutation_log": [
+        "Gen30: exit_threshold 0.720->0.596",
+        "Gen30: stop_loss_pct 0.889->0.866",
+        "Gen30: take_profit_pct 0.000->0.000",
+        "Gen30: risk_appetite 0.165->0.261"
+      ],
+      "fitness": 0.22012564962106643,
+      "birth_time": "2026-11-20T10:26:20.880630+00:00"
+    },
+    {
+      "id": "9d8c9029",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.3339115985944747,
+        "weight_volume": 0.7284275006964822,
+        "weight_volatility": 0.6674941498226413,
+        "weight_mean_reversion": 0.6492984139015875,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.1704412993846471,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 0.9601830830482387,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.11075036258940375,
+        "time_horizon": 0.15576210375342947,
+        "contrarian_bias": 0.5681650925762657,
+        "patience": 0.6896218427795877,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.7635918769499626,
+        "memory_length": 0.28045142369288445,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "0e563be1",
+        "bb9dfa17"
+      ],
+      "mutation_log": [
+        "Gen31: stop_loss_pct 0.918->0.960",
+        "Gen31: time_horizon 0.259->0.156",
+        "Gen31: patience 0.917->0.690",
+        "Gen31: regime_sensitivity 0.925->0.764"
+      ],
+      "fitness": 0.38252086136536556,
+      "birth_time": "2026-11-20T10:26:34.643111+00:00"
+    },
+    {
+      "id": "ee450e4b",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.3339115985944747,
+        "weight_volume": 0.8139141021135308,
+        "weight_volatility": 0.337797004150867,
+        "weight_mean_reversion": 0.5946180690728917,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.4293009067390241,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.27182200648457105,
+        "risk_appetite": 0.1646421257329336,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.3202252030604166,
+        "patience": 0.3797797136134333,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.5538144730144859,
+        "memory_length": 0.0,
+        "noise_filter": 0.49742776325259225
+      },
+      "parent_ids": [
+        "6f56575e",
+        "2eaccb80"
+      ],
+      "mutation_log": [
+        "Gen31: take_profit_pct 0.000->0.272",
+        "Gen31: memory_length 0.000->0.000"
+      ],
+      "fitness": -0.1453078917487513,
+      "birth_time": "2026-11-20T10:26:34.643186+00:00"
+    },
+    {
+      "id": "0b94d6ea",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.23199968522732572,
+        "weight_volume": 0.7431306753070067,
+        "weight_volatility": 0.7655291296089097,
+        "weight_mean_reversion": 0.6056921234071366,
+        "weight_trend": 0.18912150027478922,
+        "entry_threshold": 0.1704412993846471,
+        "exit_threshold": 1.0,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.34667378466497745,
+        "time_horizon": 0.20392289059124494,
+        "contrarian_bias": 0.5627166918274263,
+        "patience": 0.9058607086556835,
+        "position_sizing": 0.1572458291007818,
+        "regime_sensitivity": 0.491589944321647,
+        "memory_length": 0.35340967429060344,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "5245565e",
+        "b4374386"
+      ],
+      "mutation_log": [
+        "Gen31: exit_threshold 0.826->1.000",
+        "Gen31: time_horizon 0.259->0.204",
+        "Gen31: contrarian_bias 0.603->0.563",
+        "Gen31: position_sizing 0.088->0.157"
+      ],
+      "fitness": 0.06015129050745077,
+      "birth_time": "2026-11-20T10:26:34.643224+00:00"
+    },
+    {
+      "id": "61d1f26c",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.04025651607492778,
+        "weight_volume": 0.6129917762638932,
+        "weight_volatility": 0.5712968214906509,
+        "weight_mean_reversion": 0.6746491022349552,
+        "weight_trend": 0.673740893781841,
+        "entry_threshold": 0.17951283226815817,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.1646421257329336,
+        "time_horizon": 0.12689727715487978,
+        "contrarian_bias": 0.3202252030604166,
+        "patience": 0.3797797136134333,
+        "position_sizing": 0.08837181610484299,
+        "regime_sensitivity": 0.38410961758650486,
+        "memory_length": 0.058034984796052354,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "6f56575e",
+        "72c5a50b"
+      ],
+      "mutation_log": [
+        "Gen31: weight_price_momentum 0.112->0.040",
+        "Gen31: weight_volume 0.618->0.613",
+        "Gen31: weight_volatility 0.563->0.571",
+        "Gen31: weight_mean_reversion 0.649->0.675",
+        "Gen31: time_horizon 0.259->0.127",
+        "Gen31: regime_sensitivity 0.589->0.384"
+      ],
+      "fitness": 0.3128080615012896,
+      "birth_time": "2026-11-20T10:26:34.643262+00:00"
+    },
+    {
+      "id": "23736c06",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.09244298122495435,
+        "weight_volume": 0.6070291407735665,
+        "weight_volatility": 0.31581199802452153,
+        "weight_mean_reversion": 0.3360262737722048,
+        "weight_trend": 0.18912150027478922,
+        "entry_threshold": 0.3368817037423863,
+        "exit_threshold": 0.5960561466488677,
+        "stop_loss_pct": 0.9125325330795498,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.26127810071428903,
+        "time_horizon": 0.18638526634990488,
+        "contrarian_bias": 0.6030632891092625,
+        "patience": 0.3797797136134333,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.604853541970715,
+        "memory_length": 0.0,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "50de05f9",
+        "781ed0e6"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volatility 0.469->0.316",
+        "Gen31: stop_loss_pct 0.970->0.913"
+      ],
+      "fitness": 0.014987252919048066,
+      "birth_time": "2026-11-20T10:26:34.643300+00:00"
+    },
+    {
+      "id": "f0273bc1",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.819931051203236,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.6796375376790276,
+        "weight_trend": 0.21158156663600466,
+        "entry_threshold": 0.22662044576900314,
+        "exit_threshold": 0.8499653969172501,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.32997576117513644,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.11887717980858668,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.046188313419058186,
+        "regime_sensitivity": 0.9250209388154824,
+        "memory_length": 0.19025842334586213,
+        "noise_filter": 0.5082715849566191
+      },
+      "parent_ids": [
+        "46034a7f",
+        "f6ed7ad1"
+      ],
+      "mutation_log": [
+        "Gen31: weight_mean_reversion 0.537->0.680",
+        "Gen31: noise_filter 0.399->0.508"
+      ],
+      "fitness": 0.30286076563100817,
+      "birth_time": "2026-11-20T10:26:34.643331+00:00"
+    },
+    {
+      "id": "ae9d7f59",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.3339115985944747,
+        "weight_volume": 0.7275327953616402,
+        "weight_volatility": 0.676734032137781,
+        "weight_mean_reversion": 0.5444523786577006,
+        "weight_trend": 0.5648493727608135,
+        "entry_threshold": 0.16429158646438857,
+        "exit_threshold": 0.5960561466488677,
+        "stop_loss_pct": 0.889233181943797,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.2722929132871491,
+        "time_horizon": 0.18638526634990488,
+        "contrarian_bias": 0.5681650925762657,
+        "patience": 0.29522815700315175,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.604853541970715,
+        "memory_length": 0.35340967429060344,
+        "noise_filter": 0.315639350468098
+      },
+      "parent_ids": [
+        "ae8b9062",
+        "781ed0e6"
+      ],
+      "mutation_log": [
+        "Gen31: entry_threshold 0.175->0.164",
+        "Gen31: patience 0.380->0.295"
+      ],
+      "fitness": 0.3213606043894111,
+      "birth_time": "2026-11-20T10:26:34.643362+00:00"
+    },
+    {
+      "id": "375dcafa",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.3339115985944747,
+        "weight_volume": 0.7275327953616402,
+        "weight_volatility": 0.46393101086323213,
+        "weight_mean_reversion": 0.7775521874761673,
+        "weight_trend": 0.6464655237539397,
+        "entry_threshold": 0.17523015680523124,
+        "exit_threshold": 0.7201314943692415,
+        "stop_loss_pct": 0.889233181943797,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.11075036258940375,
+        "time_horizon": 0.18638526634990488,
+        "contrarian_bias": 0.6030632891092625,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.604853541970715,
+        "memory_length": 0.0,
+        "noise_filter": 0.315639350468098
+      },
+      "parent_ids": [
+        "0e563be1",
+        "9a976735"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volatility 0.563->0.464",
+        "Gen31: weight_mean_reversion 0.649->0.778"
+      ],
+      "fitness": 0.04244515788926073,
+      "birth_time": "2026-11-20T10:26:34.643393+00:00"
+    },
+    {
+      "id": "4b113744",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.029421186639718044,
+        "weight_volume": 0.521805586304275,
+        "weight_volatility": 0.5197960677665563,
+        "weight_mean_reversion": 0.5946180690728917,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.2352644878122222,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 0.8358285982001434,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.0,
+        "time_horizon": 0.43237859948367036,
+        "contrarian_bias": 0.6030632891092625,
+        "patience": 0.8371749650415912,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.604853541970715,
+        "memory_length": 0.11642250487795687,
+        "noise_filter": 0.4636405266904479
+      },
+      "parent_ids": [
+        "1f0ce380",
+        "af9766eb"
+      ],
+      "mutation_log": [
+        "Gen31: weight_price_momentum 0.200->0.029",
+        "Gen31: stop_loss_pct 0.918->0.836",
+        "Gen31: memory_length 0.190->0.116"
+      ],
+      "fitness": 0.19925755806925255,
+      "birth_time": "2026-11-20T10:26:34.643422+00:00"
+    },
+    {
+      "id": "5b779718",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.3959636474089585,
+        "weight_volume": 0.7275327953616402,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.6492984139015875,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.12888343027756918,
+        "exit_threshold": 0.7201314943692415,
+        "stop_loss_pct": 0.8750362016112404,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.23216340182436157,
+        "time_horizon": 0.18638526634990488,
+        "contrarian_bias": 0.5217361981893153,
+        "patience": 0.9989024379074299,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.604853541970715,
+        "memory_length": 0.19025842334586213,
+        "noise_filter": 0.315639350468098
+      },
+      "parent_ids": [
+        "9a976735",
+        "1f0ce380"
+      ],
+      "mutation_log": [
+        "Gen31: stop_loss_pct 0.889->0.875",
+        "Gen31: risk_appetite 0.092->0.232",
+        "Gen31: contrarian_bias 0.457->0.522",
+        "Gen31: patience 0.917->0.999"
+      ],
+      "fitness": 0.36921977131630157,
+      "birth_time": "2026-11-20T10:26:34.643453+00:00"
+    },
+    {
+      "id": "8c8271fc",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.3398229958308203,
+        "weight_volume": 0.521805586304275,
+        "weight_volatility": 0.5298583826490345,
+        "weight_mean_reversion": 0.8229689353994927,
+        "weight_trend": 0.5859598825524117,
+        "entry_threshold": 0.19081572825902057,
+        "exit_threshold": 0.8131889333754548,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.024651621729254454,
+        "time_horizon": 0.14936240003183932,
+        "contrarian_bias": 0.27321170242021336,
+        "patience": 0.7402779298849812,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 0.5889260475346496,
+        "memory_length": 0.0,
+        "noise_filter": 0.315639350468098
+      },
+      "parent_ids": [
+        "ca874330",
+        "c250c980"
+      ],
+      "mutation_log": [
+        "Gen31: weight_mean_reversion 0.649->0.823",
+        "Gen31: exit_threshold 0.895->0.813",
+        "Gen31: stop_loss_pct 1.000->1.000",
+        "Gen31: risk_appetite 0.020->0.025",
+        "Gen31: position_sizing 0.000->0.000"
+      ],
+      "fitness": 0.09254111751257332,
+      "birth_time": "2026-11-20T10:26:34.643486+00:00"
+    },
+    {
+      "id": "e749fbfd",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.3339115985944747,
+        "weight_volume": 0.7275327953616402,
+        "weight_volatility": 0.46871266317960325,
+        "weight_mean_reversion": 0.3360262737722048,
+        "weight_trend": 0.5188320496788665,
+        "entry_threshold": 0.3368817037423863,
+        "exit_threshold": 0.7201314943692415,
+        "stop_loss_pct": 0.889233181943797,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.2722929132871491,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.5681650925762657,
+        "patience": 0.9058607086556835,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.604853541970715,
+        "memory_length": 0.0,
+        "noise_filter": 0.315639350468098
+      },
+      "parent_ids": [
+        "ae8b9062",
+        "50de05f9"
+      ],
+      "mutation_log": [],
+      "fitness": 0.19664404476740874,
+      "birth_time": "2026-11-20T10:26:34.643521+00:00"
+    },
+    {
+      "id": "8f3c6499",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.47645801589559794,
+        "weight_volume": 0.7284275006964822,
+        "weight_volatility": 0.6674941498226413,
+        "weight_mean_reversion": 0.6492984139015875,
+        "weight_trend": 0.1309099081922038,
+        "entry_threshold": 0.1704412993846471,
+        "exit_threshold": 1.0,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.09201194831222428,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.6030632891092625,
+        "patience": 0.9058607086556835,
+        "position_sizing": 0.03957027234302448,
+        "regime_sensitivity": 0.7726893649102694,
+        "memory_length": 0.0,
+        "noise_filter": 0.46493837556994966
+      },
+      "parent_ids": [
+        "bb9dfa17",
+        "14f150e2"
+      ],
+      "mutation_log": [
+        "Gen31: weight_price_momentum 0.334->0.476",
+        "Gen31: position_sizing 0.000->0.040"
+      ],
+      "fitness": -0.017745194791391694,
+      "birth_time": "2026-11-20T10:26:34.643546+00:00"
+    },
+    {
+      "id": "06ea18ee",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.24592566894212467,
+        "weight_volume": 0.7275327953616402,
+        "weight_volatility": 0.36712460904050526,
+        "weight_mean_reversion": 0.6492984139015875,
+        "weight_trend": 0.5512654565003285,
+        "entry_threshold": 0.09739331535765987,
+        "exit_threshold": 1.0,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.0,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.4470914362766145,
+        "patience": 0.7867856544551246,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 0.5889260475346496,
+        "memory_length": 0.0,
+        "noise_filter": 0.549706299777638
+      },
+      "parent_ids": [
+        "ca874330",
+        "dbabaebd"
+      ],
+      "mutation_log": [
+        "Gen31: weight_price_momentum 0.264->0.246",
+        "Gen31: entry_threshold 0.096->0.097",
+        "Gen31: risk_appetite 0.092->0.000",
+        "Gen31: contrarian_bias 0.273->0.447"
+      ],
+      "fitness": 0.33777608377871426,
+      "birth_time": "2026-11-20T10:26:34.643580+00:00"
+    },
+    {
+      "id": "b1289c0b",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.521805586304275,
+        "weight_volatility": 0.41936533013797994,
+        "weight_mean_reversion": 0.6492984139015875,
+        "weight_trend": 0.407270410021917,
+        "entry_threshold": 0.38651175163834306,
+        "exit_threshold": 0.8145132903829608,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.26361437448068326,
+        "time_horizon": 0.29804535797487497,
+        "contrarian_bias": 0.0931383713102981,
+        "patience": 0.9788535688983527,
+        "position_sizing": 0.05099292049546057,
+        "regime_sensitivity": 0.604853541970715,
+        "memory_length": 0.19025842334586213,
+        "noise_filter": 0.31609217339171447
+      },
+      "parent_ids": [
+        "a07f55cd",
+        "ed63e145"
+      ],
+      "mutation_log": [
+        "Gen31: entry_threshold 0.175->0.387",
+        "Gen31: time_horizon 0.186->0.298",
+        "Gen31: patience 0.917->0.979",
+        "Gen31: position_sizing 0.002->0.051"
+      ],
+      "fitness": 0.17297395570540633,
+      "birth_time": "2026-11-20T10:26:34.643614+00:00"
+    },
+    {
+      "id": "ea1309bc",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.11169191260968536,
+        "weight_volume": 0.6521036264659444,
+        "weight_volatility": 0.41936533013797994,
+        "weight_mean_reversion": 0.6492984139015875,
+        "weight_trend": 0.19814661584599183,
+        "entry_threshold": 0.17951283226815817,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.14657663945680136,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.2953809220398686,
+        "patience": 0.3797797136134333,
+        "position_sizing": 0.046188313419058186,
+        "regime_sensitivity": 0.5889260475346496,
+        "memory_length": 0.0,
+        "noise_filter": 0.655460008131599
+      },
+      "parent_ids": [
+        "6f56575e",
+        "b50599d0"
+      ],
+      "mutation_log": [
+        "Gen31: weight_trend 0.189->0.198",
+        "Gen31: contrarian_bias 0.320->0.295"
+      ],
+      "fitness": 0.32684220704470857,
+      "birth_time": "2026-11-20T10:26:34.643647+00:00"
+    },
+    {
+      "id": "8f11ff99",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.6070291407735665,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.6492984139015875,
+        "weight_trend": 0.0872269062299099,
+        "entry_threshold": 0.1704412993846471,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 0.889233181943797,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.1646421257329336,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.3202252030604166,
+        "patience": 1.0,
+        "position_sizing": 0.07567796406643791,
+        "regime_sensitivity": 0.9250209388154824,
+        "memory_length": 0.0,
+        "noise_filter": 0.39923273342706206
+      },
+      "parent_ids": [
+        "58f4c03b",
+        "6f56575e"
+      ],
+      "mutation_log": [
+        "Gen31: weight_trend 0.212->0.087"
+      ],
+      "fitness": 0.20612598587736256,
+      "birth_time": "2026-11-20T10:26:34.643679+00:00"
+    },
+    {
+      "id": "32bbf4b4",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.8256422251961619,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.6492984139015875,
+        "weight_trend": 0.18912150027478922,
+        "entry_threshold": 0.1704412993846471,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 0.889233181943797,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.09201194831222428,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.3202252030604166,
+        "patience": 0.3797797136134333,
+        "position_sizing": 0.07567796406643791,
+        "regime_sensitivity": 0.5889260475346496,
+        "memory_length": 0.0,
+        "noise_filter": 0.5202583344586655
+      },
+      "parent_ids": [
+        "58f4c03b",
+        "6f56575e"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volume 0.743->0.826"
+      ],
+      "fitness": 0.3025038058448114,
+      "birth_time": "2026-11-20T10:26:34.643708+00:00"
+    },
+    {
+      "id": "385cbc77",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.7431306753070067,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.5444523786577006,
+        "weight_trend": 0.0,
+        "entry_threshold": 0.1704412993846471,
+        "exit_threshold": 0.5960561466488677,
+        "stop_loss_pct": 0.8663010455279829,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.09201194831222428,
+        "time_horizon": 0.18638526634990488,
+        "contrarian_bias": 0.0,
+        "patience": 1.0,
+        "position_sizing": 0.10008081347857925,
+        "regime_sensitivity": 1.0,
+        "memory_length": 0.06389846300225452,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "781ed0e6",
+        "58f4c03b"
+      ],
+      "mutation_log": [
+        "Gen31: weight_trend 0.212->0.000",
+        "Gen31: position_sizing 0.000->0.100",
+        "Gen31: regime_sensitivity 0.925->1.000",
+        "Gen31: memory_length 0.000->0.064"
+      ],
+      "fitness": 0.35153001574772524,
+      "birth_time": "2026-11-20T10:26:34.643735+00:00"
+    },
+    {
+      "id": "42a44edb",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.3398229958308203,
+        "weight_volume": 0.521805586304275,
+        "weight_volatility": 0.8168890098986378,
+        "weight_mean_reversion": 0.06494599107091001,
+        "weight_trend": 0.21158156663600466,
+        "entry_threshold": 0.19081572825902057,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.11628838107137499,
+        "time_horizon": 0.29164657007799666,
+        "contrarian_bias": 0.0931383713102981,
+        "patience": 0.46573119387485473,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 0.9250209388154824,
+        "memory_length": 0.0,
+        "noise_filter": 0.7323499078403639
+      },
+      "parent_ids": [
+        "c250c980",
+        "f6ed7ad1"
+      ],
+      "mutation_log": [
+        "Gen31: weight_mean_reversion 0.214->0.065",
+        "Gen31: noise_filter 0.688->0.732"
+      ],
+      "fitness": 0.04602189674340615,
+      "birth_time": "2026-11-20T10:26:34.643786+00:00"
+    },
+    {
+      "id": "b3c74106",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.26358254396370756,
+        "weight_volume": 0.7275327953616402,
+        "weight_volatility": 0.41936533013797994,
+        "weight_mean_reversion": 0.5365380780623941,
+        "weight_trend": 0.5512654565003285,
+        "entry_threshold": 0.18998886199381912,
+        "exit_threshold": 0.9304760791151292,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.0,
+        "time_horizon": 0.14936240003183932,
+        "contrarian_bias": 0.27321170242021336,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.046188313419058186,
+        "regime_sensitivity": 0.5889260475346496,
+        "memory_length": 0.19025842334586213,
+        "noise_filter": 0.315639350468098
+      },
+      "parent_ids": [
+        "ca874330",
+        "b50599d0"
+      ],
+      "mutation_log": [
+        "Gen31: exit_threshold 0.826->0.930",
+        "Gen31: stop_loss_pct 1.000->1.000",
+        "Gen31: risk_appetite 0.020->0.000"
+      ],
+      "fitness": 0.36010136974516305,
+      "birth_time": "2026-11-20T10:26:34.643826+00:00"
+    },
+    {
+      "id": "dcbcad88",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.3339115985944747,
+        "weight_volume": 0.8484205732409363,
+        "weight_volatility": 0.7023970332416087,
+        "weight_mean_reversion": 0.5946180690728917,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.4293009067390241,
+        "exit_threshold": 0.8657839216005717,
+        "stop_loss_pct": 0.9765468902333064,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.08719626423687221,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.0931383713102981,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.046188313419058186,
+        "regime_sensitivity": 0.5538144730144859,
+        "memory_length": 0.19025842334586213,
+        "noise_filter": 0.39923273342706206
+      },
+      "parent_ids": [
+        "2eaccb80",
+        "968684b2"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volume 0.814->0.848",
+        "Gen31: weight_volatility 0.563->0.702",
+        "Gen31: stop_loss_pct 1.000->0.977"
+      ],
+      "fitness": 0.27334033108750416,
+      "birth_time": "2026-11-20T10:26:34.643859+00:00"
+    },
+    {
+      "id": "895afdc9",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.3045149182333069,
+        "weight_volume": 0.521805586304275,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.7477129955919778,
+        "weight_trend": 0.21158156663600466,
+        "entry_threshold": 0.18384351827239456,
+        "exit_threshold": 0.8280214864882132,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.008258550126271946,
+        "risk_appetite": 0.19258686790983165,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.0931383713102981,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.954889903898003,
+        "memory_length": 0.19025842334586213,
+        "noise_filter": 0.39923273342706206
+      },
+      "parent_ids": [
+        "a07f55cd",
+        "968684b2"
+      ],
+      "mutation_log": [
+        "Gen31: exit_threshold 0.815->0.828",
+        "Gen31: take_profit_pct 0.000->0.008",
+        "Gen31: risk_appetite 0.087->0.193"
+      ],
+      "fitness": 0.1981052373373115,
+      "birth_time": "2026-11-20T10:26:34.643891+00:00"
+    },
+    {
+      "id": "049e54fe",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.18254920222401916,
+        "weight_volume": 0.7431306753070067,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.3818741356072112,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.18384351827239456,
+        "exit_threshold": 1.0,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.09201194831222428,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.45722989574884454,
+        "patience": 0.8371749650415912,
+        "position_sizing": 0.046188313419058186,
+        "regime_sensitivity": 0.954889903898003,
+        "memory_length": 0.19025842334586213,
+        "noise_filter": 0.4636405266904479
+      },
+      "parent_ids": [
+        "1f0ce380",
+        "968684b2"
+      ],
+      "mutation_log": [
+        "Gen31: stop_loss_pct 1.000->1.000"
+      ],
+      "fitness": 0.3299121436552483,
+      "birth_time": "2026-11-20T10:26:34.643924+00:00"
+    },
+    {
+      "id": "afaf3136",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.6209675369810332,
+        "weight_volume": 0.8139141021135308,
+        "weight_volatility": 0.10627183441487786,
+        "weight_mean_reversion": 0.5946180690728917,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.24584112294949767,
+        "exit_threshold": 0.8644580810419706,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.14779750750683415,
+        "risk_appetite": 0.04891979913976485,
+        "time_horizon": 0.43237859948367036,
+        "contrarian_bias": 0.4788095288728924,
+        "patience": 0.8371749650415912,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 0.7084581027766614,
+        "memory_length": 0.5982724856940845,
+        "noise_filter": 0.4636405266904479
+      },
+      "parent_ids": [
+        "29bf9a0d",
+        "1f0ce380"
+      ],
+      "mutation_log": [
+        "Gen31: weight_price_momentum 0.396->0.621",
+        "Gen31: take_profit_pct 0.000->0.148",
+        "Gen31: contrarian_bias 0.603->0.479",
+        "Gen31: memory_length 0.570->0.598"
+      ],
+      "fitness": -0.16416893912599068,
+      "birth_time": "2026-11-20T10:26:34.643953+00:00"
+    },
+    {
+      "id": "d34b4405",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.6521036264659444,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.7188267211155306,
+        "weight_trend": 0.21158156663600466,
+        "entry_threshold": 0.17531970784294326,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.14657663945680136,
+        "time_horizon": 0.21758529812145078,
+        "contrarian_bias": 0.0,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 1.0,
+        "memory_length": 0.19025842334586213,
+        "noise_filter": 0.655460008131599
+      },
+      "parent_ids": [
+        "58f4c03b",
+        "b50599d0"
+      ],
+      "mutation_log": [],
+      "fitness": 0.15699788102301113,
+      "birth_time": "2026-11-20T10:26:34.643987+00:00"
+    },
+    {
+      "id": "bad629c0",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.9174799637481653,
+        "weight_volatility": 0.41936533013797994,
+        "weight_mean_reversion": 0.41028897473338305,
+        "weight_trend": 0.21158156663600466,
+        "entry_threshold": 0.2430384439568038,
+        "exit_threshold": 0.8953290904938687,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.1646421257329336,
+        "time_horizon": 0.22885787509723327,
+        "contrarian_bias": 0.0931383713102981,
+        "patience": 0.9058607086556835,
+        "position_sizing": 0.07567796406643791,
+        "regime_sensitivity": 0.9481675258412192,
+        "memory_length": 0.19025842334586213,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "b50599d0",
+        "6896a49a"
+      ],
+      "mutation_log": [
+        "Gen31: entry_threshold 0.180->0.243",
+        "Gen31: regime_sensitivity 1.000->0.948"
+      ],
+      "fitness": 0.31603485270625364,
+      "birth_time": "2026-11-20T10:26:34.644014+00:00"
+    },
+    {
+      "id": "918377aa",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.7275327953616402,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.6492984139015875,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.095790918011943,
+        "exit_threshold": 0.7201314943692415,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.038119945989433635,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.0931383713102981,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.604853541970715,
+        "memory_length": 0.0,
+        "noise_filter": 0.315639350468098
+      },
+      "parent_ids": [
+        "dbabaebd",
+        "ed63e145"
+      ],
+      "mutation_log": [
+        "Gen31: risk_appetite 0.092->0.038"
+      ],
+      "fitness": 0.3445368442227678,
+      "birth_time": "2026-11-20T10:26:34.644045+00:00"
+    },
+    {
+      "id": "77a76180",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20006090451032504,
+        "weight_volume": 0.521805586304275,
+        "weight_volatility": 0.6274456385090381,
+        "weight_mean_reversion": 0.594447421357276,
+        "weight_trend": 0.7820697502129472,
+        "entry_threshold": 0.2352644878122222,
+        "exit_threshold": 0.8644580810419706,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.04891979913976485,
+        "time_horizon": 0.08897970685154763,
+        "contrarian_bias": 0.6030632891092625,
+        "patience": 0.3733935204888179,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.7084581027766614,
+        "memory_length": 0.5703937921479707,
+        "noise_filter": 0.3390726869542844
+      },
+      "parent_ids": [
+        "29bf9a0d",
+        "af9766eb"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volatility 0.563->0.627",
+        "Gen31: weight_mean_reversion 0.537->0.594"
+      ],
+      "fitness": 0.1592607940599017,
+      "birth_time": "2026-11-20T10:26:34.644074+00:00"
+    },
+    {
+      "id": "b51cf938",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.4248496679318362,
+        "weight_volume": 0.6720900742962965,
+        "weight_volatility": 0.10627183441487786,
+        "weight_mean_reversion": 0.5365380780623941,
+        "weight_trend": 0.7820697502129472,
+        "entry_threshold": 0.2352644878122222,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.04891979913976485,
+        "time_horizon": 0.1279741632034428,
+        "contrarian_bias": 0.6030632891092625,
+        "patience": 0.3017169303816202,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 0.9250209388154824,
+        "memory_length": 0.0,
+        "noise_filter": 0.3390726869542844
+      },
+      "parent_ids": [
+        "29bf9a0d",
+        "af9766eb"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volume 0.814->0.672",
+        "Gen31: time_horizon 0.259->0.128",
+        "Gen31: patience 0.373->0.302"
+      ],
+      "fitness": 0.16746796876281464,
+      "birth_time": "2026-11-20T10:26:34.644105+00:00"
+    },
+    {
+      "id": "ea700e26",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.4248496679318362,
+        "weight_volume": 0.8139141021135308,
+        "weight_volatility": 0.10627183441487786,
+        "weight_mean_reversion": 0.5365380780623941,
+        "weight_trend": 0.7820697502129472,
+        "entry_threshold": 0.24584112294949767,
+        "exit_threshold": 0.8644580810419706,
+        "stop_loss_pct": 0.9931910800920212,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.04891979913976485,
+        "time_horizon": 0.08897970685154763,
+        "contrarian_bias": 0.6030632891092625,
+        "patience": 0.9892244655954198,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 0.7084581027766614,
+        "memory_length": 0.5703937921479707,
+        "noise_filter": 0.3390726869542844
+      },
+      "parent_ids": [
+        "29bf9a0d",
+        "29bf9a0d"
+      ],
+      "mutation_log": [
+        "Gen31: stop_loss_pct 0.970->0.993"
+      ],
+      "fitness": 0.14363352702575607,
+      "birth_time": "2026-11-20T10:26:34.644139+00:00"
+    },
+    {
+      "id": "7b757d85",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.3045149182333069,
+        "weight_volume": 0.521805586304275,
+        "weight_volatility": 0.41936533013797994,
+        "weight_mean_reversion": 0.7883627888239453,
+        "weight_trend": 0.407270410021917,
+        "entry_threshold": 0.18384351827239456,
+        "exit_threshold": 0.7566482894102204,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.004272942401508234,
+        "risk_appetite": 0.265813195080167,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.0931383713102981,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.046188313419058186,
+        "regime_sensitivity": 1.0,
+        "memory_length": 0.19025842334586213,
+        "noise_filter": 0.31609217339171447
+      },
+      "parent_ids": [
+        "968684b2",
+        "a07f55cd"
+      ],
+      "mutation_log": [
+        "Gen31: weight_mean_reversion 0.748->0.788",
+        "Gen31: exit_threshold 0.815->0.757",
+        "Gen31: take_profit_pct 0.000->0.004",
+        "Gen31: risk_appetite 0.116->0.266"
+      ],
+      "fitness": 0.18428549318402607,
+      "birth_time": "2026-11-20T10:26:34.644169+00:00"
+    },
+    {
+      "id": "db4d5414",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.7275327953616402,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.7424270116021657,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.095790918011943,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.14657663945680136,
+        "time_horizon": 0.21758529812145078,
+        "contrarian_bias": 0.0931383713102981,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.604853541970715,
+        "memory_length": 0.0,
+        "noise_filter": 0.655460008131599
+      },
+      "parent_ids": [
+        "b50599d0",
+        "ed63e145"
+      ],
+      "mutation_log": [
+        "Gen31: weight_mean_reversion 0.649->0.742",
+        "Gen31: memory_length 0.000->0.000"
+      ],
+      "fitness": 0.3472796890948892,
+      "birth_time": "2026-11-20T10:26:34.644201+00:00"
+    },
+    {
+      "id": "8d28af15",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.02439959685387807,
+        "weight_volume": 0.5170827186299127,
+        "weight_volatility": 0.501203370889477,
+        "weight_mean_reversion": 0.5517078604847083,
+        "weight_trend": 0.6874459732749836,
+        "entry_threshold": 0.10478854888923893,
+        "exit_threshold": 0.7201314943692415,
+        "stop_loss_pct": 0.889233181943797,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.33090676042288647,
+        "time_horizon": 0.18638526634990488,
+        "contrarian_bias": 0.11887717980858668,
+        "patience": 0.9058607086556835,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.6546030779281229,
+        "memory_length": 0.0,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "868c9067",
+        "ae8b9062"
+      ],
+      "mutation_log": [
+        "Gen31: weight_price_momentum 0.006->0.024",
+        "Gen31: weight_volatility 0.563->0.501",
+        "Gen31: weight_trend 0.485->0.687",
+        "Gen31: risk_appetite 0.272->0.331"
+      ],
+      "fitness": 0.2816688479795257,
+      "birth_time": "2026-11-20T10:26:34.644231+00:00"
+    },
+    {
+      "id": "a1f2f859",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.7275327953616402,
+        "weight_volatility": 0.6383659926671786,
+        "weight_mean_reversion": 0.6492984139015875,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.095790918011943,
+        "exit_threshold": 0.7201314943692415,
+        "stop_loss_pct": 0.889233181943797,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.26361437448068326,
+        "time_horizon": 0.18638526634990488,
+        "contrarian_bias": 0.0931383713102981,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.604853541970715,
+        "memory_length": 0.0,
+        "noise_filter": 0.315639350468098
+      },
+      "parent_ids": [
+        "ed63e145",
+        "ed63e145"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volatility 0.563->0.638"
+      ],
+      "fitness": 0.34829059486503766,
+      "birth_time": "2026-11-20T10:26:34.644265+00:00"
+    },
+    {
+      "id": "15d2b158",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.4254574598487165,
+        "weight_volume": 0.7431306753070067,
+        "weight_volatility": 0.10627183441487786,
+        "weight_mean_reversion": 0.5365380780623941,
+        "weight_trend": 0.21158156663600466,
+        "entry_threshold": 0.1704412993846471,
+        "exit_threshold": 0.8644580810419706,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.0,
+        "time_horizon": 0.1215952350718398,
+        "contrarian_bias": 0.6030632891092625,
+        "patience": 1.0,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 0.7084581027766614,
+        "memory_length": 0.0,
+        "noise_filter": 0.39923273342706206
+      },
+      "parent_ids": [
+        "58f4c03b",
+        "29bf9a0d"
+      ],
+      "mutation_log": [
+        "Gen31: weight_price_momentum 0.425->0.425",
+        "Gen31: risk_appetite 0.092->0.000",
+        "Gen31: time_horizon 0.089->0.122"
+      ],
+      "fitness": 0.4354864484312566,
+      "birth_time": "2026-11-20T10:26:34.644292+00:00"
+    },
+    {
+      "id": "9516a716",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.11169191260968536,
+        "weight_volume": 0.9174799637481653,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.5365380780623941,
+        "weight_trend": 0.18912150027478922,
+        "entry_threshold": 0.17951283226815817,
+        "exit_threshold": 0.8953290904938687,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.1646421257329336,
+        "time_horizon": 0.22885787509723327,
+        "contrarian_bias": 0.011806179642728551,
+        "patience": 0.9924572470412056,
+        "position_sizing": 0.07567796406643791,
+        "regime_sensitivity": 0.9250209388154824,
+        "memory_length": 0.14080389325854845,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "46034a7f",
+        "6896a49a"
+      ],
+      "mutation_log": [
+        "Gen31: stop_loss_pct 0.987->1.000",
+        "Gen31: contrarian_bias 0.119->0.012"
+      ],
+      "fitness": 0.33355086884295126,
+      "birth_time": "2026-11-20T10:26:34.644324+00:00"
+    },
+    {
+      "id": "f57eb1a1",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.6183487964771388,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.5946180690728917,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.10078331869094279,
+        "exit_threshold": 1.0,
+        "stop_loss_pct": 0.889233181943797,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.20329891408785772,
+        "time_horizon": 0.18638526634990488,
+        "contrarian_bias": 0.0931383713102981,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 1.0,
+        "memory_length": 0.0,
+        "noise_filter": 0.549706299777638
+      },
+      "parent_ids": [
+        "dbabaebd",
+        "ed63e145"
+      ],
+      "mutation_log": [
+        "Gen31: entry_threshold 0.096->0.101",
+        "Gen31: risk_appetite 0.092->0.203"
+      ],
+      "fitness": 0.33776265662394356,
+      "birth_time": "2026-11-20T10:26:34.644354+00:00"
+    },
+    {
+      "id": "bc49ffcc",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.6183487964771388,
+        "weight_volatility": 0.36712460904050526,
+        "weight_mean_reversion": 0.7188267211155306,
+        "weight_trend": 0.22038846327126144,
+        "entry_threshold": 0.1704412993846471,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 0.9365177070521616,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.09201194831222428,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.5681650925762657,
+        "patience": 0.7867856544551246,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 1.0,
+        "memory_length": 0.14820368950122845,
+        "noise_filter": 0.549706299777638
+      },
+      "parent_ids": [
+        "dbabaebd",
+        "58f4c03b"
+      ],
+      "mutation_log": [
+        "Gen31: stop_loss_pct 0.970->0.937",
+        "Gen31: memory_length 0.000->0.148"
+      ],
+      "fitness": 0.1956908271913593,
+      "birth_time": "2026-11-20T10:26:34.644383+00:00"
+    },
+    {
+      "id": "03b7bc16",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.09244298122495435,
+        "weight_volume": 0.6183487964771388,
+        "weight_volatility": 0.46871266317960325,
+        "weight_mean_reversion": 0.3360262737722048,
+        "weight_trend": 0.5188320496788665,
+        "entry_threshold": 0.3368817037423863,
+        "exit_threshold": 1.0,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.08544413541181506,
+        "risk_appetite": 0.07020684121664483,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.6030632891092625,
+        "patience": 0.9058607086556835,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 0.5889260475346496,
+        "memory_length": 0.0,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "50de05f9",
+        "50de05f9"
+      ],
+      "mutation_log": [
+        "Gen31: take_profit_pct 0.000->0.085",
+        "Gen31: position_sizing 0.002->0.000"
+      ],
+      "fitness": -0.331987851677558,
+      "birth_time": "2026-11-20T10:26:34.644413+00:00"
+    },
+    {
+      "id": "67376d37",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.09244298122495435,
+        "weight_volume": 0.521805586304275,
+        "weight_volatility": 0.3542251772044353,
+        "weight_mean_reversion": 0.5282513835004853,
+        "weight_trend": 0.4849151849100706,
+        "entry_threshold": 0.4190492005272981,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 0.9178807037481482,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.07020684121664483,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.6030632891092625,
+        "patience": 0.8560265737265887,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.9250209388154824,
+        "memory_length": 0.0,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "50de05f9",
+        "af9766eb"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volatility 0.469->0.354",
+        "Gen31: weight_mean_reversion 0.537->0.528",
+        "Gen31: entry_threshold 0.235->0.419",
+        "Gen31: patience 0.906->0.856",
+        "Gen31: memory_length 0.000->0.000"
+      ],
+      "fitness": 0.2637687870975213,
+      "birth_time": "2026-11-20T10:26:34.644443+00:00"
+    },
+    {
+      "id": "c93f97c5",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.6521036264659444,
+        "weight_volatility": 0.41936533013797994,
+        "weight_mean_reversion": 0.5365380780623941,
+        "weight_trend": 0.21158156663600466,
+        "entry_threshold": 0.16361833850589996,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.14657663945680136,
+        "time_horizon": 0.21758529812145078,
+        "contrarian_bias": 0.03950786247348272,
+        "patience": 0.8953926975700766,
+        "position_sizing": 0.046188313419058186,
+        "regime_sensitivity": 0.9250209388154824,
+        "memory_length": 0.19025842334586213,
+        "noise_filter": 0.39923273342706206
+      },
+      "parent_ids": [
+        "b50599d0",
+        "58f4c03b"
+      ],
+      "mutation_log": [
+        "Gen31: entry_threshold 0.175->0.164",
+        "Gen31: contrarian_bias 0.000->0.040",
+        "Gen31: patience 0.917->0.895"
+      ],
+      "fitness": 0.30286076563100806,
+      "birth_time": "2026-11-20T10:26:34.644477+00:00"
+    },
+    {
+      "id": "79b920f7",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.4248496679318362,
+        "weight_volume": 0.8139141021135308,
+        "weight_volatility": 0.22353889935596882,
+        "weight_mean_reversion": 0.5365380780623941,
+        "weight_trend": 0.7820697502129472,
+        "entry_threshold": 0.18496261939346595,
+        "exit_threshold": 0.8644580810419706,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.14657663945680136,
+        "time_horizon": 0.21758529812145078,
+        "contrarian_bias": 0.0931383713102981,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.026122610072043393,
+        "regime_sensitivity": 1.0,
+        "memory_length": 0.5703937921479707,
+        "noise_filter": 0.31894033802791816
+      },
+      "parent_ids": [
+        "b50599d0",
+        "29bf9a0d"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volatility 0.106->0.224",
+        "Gen31: entry_threshold 0.175->0.185",
+        "Gen31: position_sizing 0.046->0.026",
+        "Gen31: noise_filter 0.339->0.319"
+      ],
+      "fitness": 0.2948671276906616,
+      "birth_time": "2026-11-20T10:26:34.644510+00:00"
+    },
+    {
+      "id": "0dd86b7b",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.22406660553264843,
+        "weight_volume": 0.6183487964771388,
+        "weight_volatility": 0.5197960677665563,
+        "weight_mean_reversion": 0.5796731366181932,
+        "weight_trend": 0.673740893781841,
+        "entry_threshold": 0.12888343027756918,
+        "exit_threshold": 0.8657839216005717,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.07394578312558711,
+        "risk_appetite": 0.09201194831222428,
+        "time_horizon": 0.43237859948367036,
+        "contrarian_bias": 0.41155807349855933,
+        "patience": 1.0,
+        "position_sizing": 0.06835356549711913,
+        "regime_sensitivity": 0.604853541970715,
+        "memory_length": 0.19025842334586213,
+        "noise_filter": 0.4636405266904479
+      },
+      "parent_ids": [
+        "72c5a50b",
+        "1f0ce380"
+      ],
+      "mutation_log": [
+        "Gen31: weight_mean_reversion 0.595->0.580",
+        "Gen31: stop_loss_pct 0.970->1.000",
+        "Gen31: take_profit_pct 0.000->0.074",
+        "Gen31: contrarian_bias 0.568->0.412",
+        "Gen31: patience 1.000->1.000",
+        "Gen31: position_sizing 0.002->0.068"
+      ],
+      "fitness": -0.29594393563051946,
+      "birth_time": "2026-11-20T10:26:34.644543+00:00"
+    },
+    {
+      "id": "9173394d",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.005786001623129033,
+        "weight_volume": 0.6183487964771388,
+        "weight_volatility": 0.36712460904050526,
+        "weight_mean_reversion": 0.3360262737722048,
+        "weight_trend": 0.22038846327126144,
+        "entry_threshold": 0.27419328271305027,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 0.8223749051065453,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.1588239425603656,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.0931383713102981,
+        "patience": 0.7867856544551246,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.9250209388154824,
+        "memory_length": 0.3586877039105809,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "dbabaebd",
+        "14692e53"
+      ],
+      "mutation_log": [
+        "Gen31: entry_threshold 0.170->0.274",
+        "Gen31: risk_appetite 0.136->0.159"
+      ],
+      "fitness": 0.32207888822407893,
+      "birth_time": "2026-11-20T10:26:34.644580+00:00"
+    },
+    {
+      "id": "8960fba6",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.4248496679318362,
+        "weight_volume": 0.6722865134428783,
+        "weight_volatility": 0.10627183441487786,
+        "weight_mean_reversion": 0.5365380780623941,
+        "weight_trend": 0.7820697502129472,
+        "entry_threshold": 0.29036768850002376,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.04891979913976485,
+        "time_horizon": 0.20948301402551683,
+        "contrarian_bias": 0.6030632891092625,
+        "patience": 0.3797797136134333,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 0.7084581027766614,
+        "memory_length": 0.0,
+        "noise_filter": 0.3390726869542844
+      },
+      "parent_ids": [
+        "29bf9a0d",
+        "6f56575e"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volume 0.607->0.672",
+        "Gen31: entry_threshold 0.246->0.290",
+        "Gen31: time_horizon 0.259->0.209"
+      ],
+      "fitness": 0.09428795757249386,
+      "birth_time": "2026-11-20T10:26:34.644611+00:00"
+    },
+    {
+      "id": "97d8d38c",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.3339115985944747,
+        "weight_volume": 0.521805586304275,
+        "weight_volatility": 0.36712460904050526,
+        "weight_mean_reversion": 0.533873233089478,
+        "weight_trend": 0.5859598825524117,
+        "entry_threshold": 0.09587665182923572,
+        "exit_threshold": 0.9513178101374264,
+        "stop_loss_pct": 0.9450949299933469,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.0,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.5681650925762657,
+        "patience": 0.7867856544551246,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 1.0,
+        "memory_length": 0.0,
+        "noise_filter": 0.7331382405663704
+      },
+      "parent_ids": [
+        "83dfce6d",
+        "dbabaebd"
+      ],
+      "mutation_log": [
+        "Gen31: weight_mean_reversion 0.595->0.534",
+        "Gen31: exit_threshold 0.951->0.951",
+        "Gen31: position_sizing 0.000->0.000",
+        "Gen31: noise_filter 0.550->0.733"
+      ],
+      "fitness": -0.00292636437749233,
+      "birth_time": "2026-11-20T10:26:34.644641+00:00"
+    },
+    {
+      "id": "d7f6ffc9",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.3339115985944747,
+        "weight_volume": 0.6183487964771388,
+        "weight_volatility": 0.337797004150867,
+        "weight_mean_reversion": 0.5946180690728917,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.4293009067390241,
+        "exit_threshold": 0.8657839216005717,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.09201194831222428,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.5681650925762657,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 1.0,
+        "memory_length": 0.0,
+        "noise_filter": 0.549706299777638
+      },
+      "parent_ids": [
+        "dbabaebd",
+        "2eaccb80"
+      ],
+      "mutation_log": [
+        "Gen31: regime_sensitivity 1.000->1.000"
+      ],
+      "fitness": -0.0007684636012750268,
+      "birth_time": "2026-11-20T10:26:34.644675+00:00"
+    },
+    {
+      "id": "c577ec47",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.09244298122495435,
+        "weight_volume": 0.6183487964771388,
+        "weight_volatility": 0.46871266317960325,
+        "weight_mean_reversion": 0.7188267211155306,
+        "weight_trend": 0.21158156663600466,
+        "entry_threshold": 0.1704412993846471,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 0.889233181943797,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.0,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.6030632891092625,
+        "patience": 0.9058607086556835,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 1.0,
+        "memory_length": 0.0,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "50de05f9",
+        "58f4c03b"
+      ],
+      "mutation_log": [
+        "Gen31: risk_appetite 0.092->0.000",
+        "Gen31: regime_sensitivity 0.925->1.000"
+      ],
+      "fitness": 0.19903054851613086,
+      "birth_time": "2026-11-20T10:26:34.644704+00:00"
+    },
+    {
+      "id": "24942bd1",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.09244298122495435,
+        "weight_volume": 0.6183487964771388,
+        "weight_volatility": 0.46871266317960325,
+        "weight_mean_reversion": 0.6492984139015875,
+        "weight_trend": 0.5188320496788665,
+        "entry_threshold": 0.1704412993846471,
+        "exit_threshold": 1.0,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.07020684121664483,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.6030632891092625,
+        "patience": 0.9058607086556835,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 0.5889260475346496,
+        "memory_length": 0.0,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "50de05f9",
+        "14f150e2"
+      ],
+      "mutation_log": [],
+      "fitness": 0.22027841107522808,
+      "birth_time": "2026-11-20T10:26:34.644734+00:00"
+    },
+    {
+      "id": "88f42dc1",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.521805586304275,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.3431784746054098,
+        "weight_trend": 0.18912150027478922,
+        "entry_threshold": 0.3368817037423863,
+        "exit_threshold": 0.8499653969172501,
+        "stop_loss_pct": 0.9868722328283251,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.32997576117513644,
+        "time_horizon": 0.22885787509723327,
+        "contrarian_bias": 0.0931383713102981,
+        "patience": 0.9924572470412056,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 0.9250209388154824,
+        "memory_length": 0.19000857277107167,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "46034a7f",
+        "fee730f3"
+      ],
+      "mutation_log": [
+        "Gen31: weight_mean_reversion 0.336->0.343"
+      ],
+      "fitness": 0.27395675889767884,
+      "birth_time": "2026-11-20T10:26:34.644759+00:00"
+    },
+    {
+      "id": "ad0b63f4",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.3339115985944747,
+        "weight_volume": 0.6183487964771388,
+        "weight_volatility": 0.676734032137781,
+        "weight_mean_reversion": 0.5946180690728917,
+        "weight_trend": 0.5648493727608135,
+        "entry_threshold": 0.09587665182923572,
+        "exit_threshold": 1.0,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.09201194831222428,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.5681650925762657,
+        "patience": 0.9058607086556835,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 1.0,
+        "memory_length": 0.0,
+        "noise_filter": 0.315639350468098
+      },
+      "parent_ids": [
+        "dbabaebd",
+        "ae8b9062"
+      ],
+      "mutation_log": [
+        "Gen31: stop_loss_pct 0.970->1.000",
+        "Gen31: regime_sensitivity 1.000->1.000"
+      ],
+      "fitness": 0.3603060765700951,
+      "birth_time": "2026-11-20T10:26:34.644825+00:00"
+    },
+    {
+      "id": "f4b9f949",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.7943177129023973,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.7188267211155306,
+        "weight_trend": 0.21158156663600466,
+        "entry_threshold": 0.17523015680523124,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 0.889233181943797,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.09201194831222428,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.0,
+        "patience": 0.7778163420353518,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.9250209388154824,
+        "memory_length": 0.0,
+        "noise_filter": 0.39923273342706206
+      },
+      "parent_ids": [
+        "9a976735",
+        "58f4c03b"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volume 0.743->0.794",
+        "Gen31: patience 0.917->0.778"
+      ],
+      "fitness": 0.2680645644941008,
+      "birth_time": "2026-11-20T10:26:34.644860+00:00"
+    },
+    {
+      "id": "39725dad",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.6521036264659444,
+        "weight_volatility": 0.41936533013797994,
+        "weight_mean_reversion": 0.5517078604847083,
+        "weight_trend": 0.21158156663600466,
+        "entry_threshold": 0.17531970784294326,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 0.889233181943797,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.2722929132871491,
+        "time_horizon": 0.21758529812145078,
+        "contrarian_bias": 0.5681650925762657,
+        "patience": 0.9058607086556835,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.8947203411005177,
+        "memory_length": 0.37793235808302733,
+        "noise_filter": 0.315639350468098
+      },
+      "parent_ids": [
+        "ae8b9062",
+        "b50599d0"
+      ],
+      "mutation_log": [
+        "Gen31: regime_sensitivity 1.000->0.895",
+        "Gen31: memory_length 0.353->0.378"
+      ],
+      "fitness": 0.040249616132734256,
+      "birth_time": "2026-11-20T10:26:34.644892+00:00"
+    },
+    {
+      "id": "57a7c1f8",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.23199968522732572,
+        "weight_volume": 0.521805586304275,
+        "weight_volatility": 0.10627183441487786,
+        "weight_mean_reversion": 0.5517078604847083,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.17531970784294326,
+        "exit_threshold": 0.8145132903829608,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.3750842678376531,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.5681650925762657,
+        "patience": 0.9058607086556835,
+        "position_sizing": 0.08837181610484299,
+        "regime_sensitivity": 0.7726893649102694,
+        "memory_length": 0.19025842334586213,
+        "noise_filter": 0.42745397190822
+      },
+      "parent_ids": [
+        "a07f55cd",
+        "e6a64123"
+      ],
+      "mutation_log": [
+        "Gen31: take_profit_pct 0.000->0.000",
+        "Gen31: noise_filter 0.316->0.427"
+      ],
+      "fitness": 0.24362620449785707,
+      "birth_time": "2026-11-20T10:26:34.644923+00:00"
+    },
+    {
+      "id": "e01a0830",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.3339115985944747,
+        "weight_volume": 0.6843757745169234,
+        "weight_volatility": 0.5197960677665563,
+        "weight_mean_reversion": 0.5946180690728917,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.09587665182923572,
+        "exit_threshold": 1.0,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.09201194831222428,
+        "time_horizon": 0.43237859948367036,
+        "contrarian_bias": 0.5681650925762657,
+        "patience": 0.9104089954083167,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 1.0,
+        "memory_length": 0.0,
+        "noise_filter": 0.549706299777638
+      },
+      "parent_ids": [
+        "dbabaebd",
+        "1f0ce380"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volume 0.618->0.684",
+        "Gen31: patience 0.787->0.910"
+      ],
+      "fitness": 0.22000589418604247,
+      "birth_time": "2026-11-20T10:26:34.644953+00:00"
+    },
+    {
+      "id": "34b6b429",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.18254920222401916,
+        "weight_volume": 0.6521036264659444,
+        "weight_volatility": 0.41936533013797994,
+        "weight_mean_reversion": 0.40862857551144094,
+        "weight_trend": 0.21158156663600466,
+        "entry_threshold": 0.17531970784294326,
+        "exit_threshold": 0.8953290904938687,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.08719626423687221,
+        "time_horizon": 0.21758529812145078,
+        "contrarian_bias": 0.0931383713102981,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.046188313419058186,
+        "regime_sensitivity": 1.0,
+        "memory_length": 0.19025842334586213,
+        "noise_filter": 0.39923273342706206
+      },
+      "parent_ids": [
+        "b50599d0",
+        "968684b2"
+      ],
+      "mutation_log": [
+        "Gen31: weight_mean_reversion 0.537->0.409"
+      ],
+      "fitness": 0.3198295406441695,
+      "birth_time": "2026-11-20T10:26:34.644984+00:00"
+    },
+    {
+      "id": "084ae901",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.11169191260968536,
+        "weight_volume": 0.8139141021135308,
+        "weight_volatility": 0.337797004150867,
+        "weight_mean_reversion": 0.50603232899879,
+        "weight_trend": 0.2357791026853186,
+        "entry_threshold": 0.43588825988282126,
+        "exit_threshold": 0.8657839216005717,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.09201194831222428,
+        "time_horizon": 0.21693177400458238,
+        "contrarian_bias": 0.6030632891092625,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.604853541970715,
+        "memory_length": 0.5703937921479707,
+        "noise_filter": 0.4077517194963271
+      },
+      "parent_ids": [
+        "781ed0e6",
+        "2eaccb80"
+      ],
+      "mutation_log": [
+        "Gen31: weight_mean_reversion 0.544->0.506",
+        "Gen31: weight_trend 0.189->0.236",
+        "Gen31: entry_threshold 0.429->0.436",
+        "Gen31: stop_loss_pct 1.000->1.000",
+        "Gen31: noise_filter 0.497->0.408"
+      ],
+      "fitness": 0.19903054851613108,
+      "birth_time": "2026-11-20T10:26:34.645012+00:00"
+    },
+    {
+      "id": "10d01428",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.3339115985944747,
+        "weight_volume": 0.6183487964771388,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.6492984139015875,
+        "weight_trend": 0.6464655237539397,
+        "entry_threshold": 0.09587665182923572,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 0.9178807037481482,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.09201194831222428,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.6030632891092625,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 1.0,
+        "memory_length": 0.0,
+        "noise_filter": 0.549706299777638
+      },
+      "parent_ids": [
+        "dbabaebd",
+        "0e563be1"
+      ],
+      "mutation_log": [],
+      "fitness": 0.2681427127904721,
+      "birth_time": "2026-11-20T10:26:34.645047+00:00"
+    },
+    {
+      "id": "8e9cafee",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.7431306753070067,
+        "weight_volatility": 0.36712460904050526,
+        "weight_mean_reversion": 0.7188267211155306,
+        "weight_trend": 0.27137064640375397,
+        "entry_threshold": 0.09587665182923572,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.09201194831222428,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.3859997680692916,
+        "patience": 1.0,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 1.0,
+        "memory_length": 0.0,
+        "noise_filter": 0.39923273342706206
+      },
+      "parent_ids": [
+        "dbabaebd",
+        "58f4c03b"
+      ],
+      "mutation_log": [
+        "Gen31: weight_trend 0.212->0.271",
+        "Gen31: contrarian_bias 0.568->0.386"
+      ],
+      "fitness": 0.34972808748817374,
+      "birth_time": "2026-11-20T10:26:34.645073+00:00"
+    },
+    {
+      "id": "24a21030",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.0,
+        "weight_volume": 0.7431306753070067,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.7188267211155306,
+        "weight_trend": 0.5188320496788665,
+        "entry_threshold": 0.1704412993846471,
+        "exit_threshold": 1.0,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.09201194831222428,
+        "time_horizon": 0.14213393745233427,
+        "contrarian_bias": 0.569662124406587,
+        "patience": 1.0,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.9250209388154824,
+        "memory_length": 0.0,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "50de05f9",
+        "58f4c03b"
+      ],
+      "mutation_log": [
+        "Gen31: weight_price_momentum 0.092->0.000",
+        "Gen31: time_horizon 0.259->0.142",
+        "Gen31: contrarian_bias 0.603->0.570",
+        "Gen31: memory_length 0.000->0.000"
+      ],
+      "fitness": 0.24451236263957363,
+      "birth_time": "2026-11-20T10:26:34.645102+00:00"
+    },
+    {
+      "id": "f37a2bf6",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.09023871363046665,
+        "weight_volume": 0.521805586304275,
+        "weight_volatility": 0.41936533013797994,
+        "weight_mean_reversion": 0.7477129955919778,
+        "weight_trend": 0.407270410021917,
+        "entry_threshold": 0.04324795421649425,
+        "exit_threshold": 0.8145132903829608,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.09201194831222428,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.2717941519060598,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.7726893649102694,
+        "memory_length": 0.14080389325854845,
+        "noise_filter": 0.31609217339171447
+      },
+      "parent_ids": [
+        "976a3ccf",
+        "a07f55cd"
+      ],
+      "mutation_log": [
+        "Gen31: weight_price_momentum 0.305->0.090"
+      ],
+      "fitness": 0.20770973973956416,
+      "birth_time": "2026-11-20T10:26:34.645134+00:00"
+    },
+    {
+      "id": "2e378cef",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.521805586304275,
+        "weight_volatility": 0.8802097134901345,
+        "weight_mean_reversion": 0.6492984139015875,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.095790918011943,
+        "exit_threshold": 0.7201314943692415,
+        "stop_loss_pct": 0.889233181943797,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.26361437448068326,
+        "time_horizon": 0.18638526634990488,
+        "contrarian_bias": 0.0931383713102981,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.6546030779281229,
+        "memory_length": 0.0,
+        "noise_filter": 0.6878340767221942
+      },
+      "parent_ids": [
+        "c250c980",
+        "ed63e145"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volatility 0.817->0.880"
+      ],
+      "fitness": 0.12622610100287948,
+      "birth_time": "2026-11-20T10:26:34.645163+00:00"
+    },
+    {
+      "id": "11f1425e",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.09244298122495435,
+        "weight_volume": 0.6183487964771388,
+        "weight_volatility": 0.46871266317960325,
+        "weight_mean_reversion": 0.3360262737722048,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.095790918011943,
+        "exit_threshold": 0.8665578203188239,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.24387969083685845,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.0931383713102981,
+        "patience": 0.9058607086556835,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.5889260475346496,
+        "memory_length": 0.0,
+        "noise_filter": 0.41121819180552244
+      },
+      "parent_ids": [
+        "ed63e145",
+        "50de05f9"
+      ],
+      "mutation_log": [
+        "Gen31: exit_threshold 1.000->0.867",
+        "Gen31: risk_appetite 0.264->0.244",
+        "Gen31: noise_filter 0.480->0.411"
+      ],
+      "fitness": 0.2904561816701091,
+      "birth_time": "2026-11-20T10:26:34.645191+00:00"
+    },
+    {
+      "id": "fea2ba56",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.18254920222401916,
+        "weight_volume": 0.521805586304275,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.7477129955919778,
+        "weight_trend": 0.18912150027478922,
+        "entry_threshold": 0.3368817037423863,
+        "exit_threshold": 0.7620466081084556,
+        "stop_loss_pct": 0.9999086001872592,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.11628838107137499,
+        "time_horizon": 0.22885787509723327,
+        "contrarian_bias": 0.45722989574884454,
+        "patience": 0.3904237001769567,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 1.0,
+        "memory_length": 0.1032588845401927,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "a07f55cd",
+        "fee730f3"
+      ],
+      "mutation_log": [
+        "Gen31: stop_loss_pct 0.976->1.000",
+        "Gen31: memory_length 0.190->0.103"
+      ],
+      "fitness": 0.1737625370356726,
+      "birth_time": "2026-11-20T10:26:34.645225+00:00"
+    },
+    {
+      "id": "d38a4920",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.4248496679318362,
+        "weight_volume": 0.8139141021135308,
+        "weight_volatility": 0.0,
+        "weight_mean_reversion": 0.2690452083293792,
+        "weight_trend": 0.21158156663600466,
+        "entry_threshold": 0.24584112294949767,
+        "exit_threshold": 0.8644580810419706,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.43096228255722363,
+        "time_horizon": 0.08897970685154763,
+        "contrarian_bias": 0.6030632891092625,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 0.9250209388154824,
+        "memory_length": 0.19025842334586213,
+        "noise_filter": 0.3390726869542844
+      },
+      "parent_ids": [
+        "f6ed7ad1",
+        "29bf9a0d"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volatility 0.106->0.000",
+        "Gen31: weight_mean_reversion 0.214->0.269",
+        "Gen31: risk_appetite 0.347->0.431",
+        "Gen31: position_sizing 0.000->0.000"
+      ],
+      "fitness": 0.23652519408518471,
+      "birth_time": "2026-11-20T10:26:34.645256+00:00"
+    },
+    {
+      "id": "ec2dc9ff",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.09244298122495435,
+        "weight_volume": 0.6183487964771388,
+        "weight_volatility": 0.47788520146775065,
+        "weight_mean_reversion": 0.5517078604847083,
+        "weight_trend": 0.18912150027478922,
+        "entry_threshold": 0.1313444262872267,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.0,
+        "time_horizon": 0.2439162883653322,
+        "contrarian_bias": 0.11887717980858668,
+        "patience": 0.9058607086556835,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.8653124404764259,
+        "memory_length": 0.35340967429060344,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "50de05f9",
+        "b4374386"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volatility 0.469->0.478",
+        "Gen31: risk_appetite 0.070->0.000",
+        "Gen31: time_horizon 0.259->0.244"
+      ],
+      "fitness": 0.2979444706041823,
+      "birth_time": "2026-11-20T10:26:34.645288+00:00"
+    },
+    {
+      "id": "994cefaf",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.7275327953616402,
+        "weight_volatility": 0.5944264411789261,
+        "weight_mean_reversion": 0.5365380780623941,
+        "weight_trend": 0.5859598825524117,
+        "entry_threshold": 0.095790918011943,
+        "exit_threshold": 0.7201314943692415,
+        "stop_loss_pct": 0.889233181943797,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.0,
+        "time_horizon": 0.18638526634990488,
+        "contrarian_bias": 0.5681650925762657,
+        "patience": 0.3733935204888179,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.6546030779281229,
+        "memory_length": 0.0,
+        "noise_filter": 0.6878340767221942
+      },
+      "parent_ids": [
+        "83dfce6d",
+        "ed63e145"
+      ],
+      "mutation_log": [],
+      "fitness": 0.3248690607290643,
+      "birth_time": "2026-11-20T10:26:34.645323+00:00"
+    },
+    {
+      "id": "25b264b8",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.23199968522732572,
+        "weight_volume": 0.7431306753070067,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.6492984139015875,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.04324795421649425,
+        "exit_threshold": 1.0,
+        "stop_loss_pct": 0.9761767638243187,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.09201194831222428,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.6030632891092625,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 0.7726893649102694,
+        "memory_length": 0.14080389325854845,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "976a3ccf",
+        "14f150e2"
+      ],
+      "mutation_log": [],
+      "fitness": 0.22027833562935276,
+      "birth_time": "2026-11-20T10:26:34.645348+00:00"
+    },
+    {
+      "id": "5f648939",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.3959636474089585,
+        "weight_volume": 1.0,
+        "weight_volatility": 0.5197960677665563,
+        "weight_mean_reversion": 0.41028897473338305,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.17951283226815817,
+        "exit_threshold": 1.0,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.14931287344309568,
+        "risk_appetite": 0.16877119766641746,
+        "time_horizon": 0.22885787509723327,
+        "contrarian_bias": 0.18228714362288123,
+        "patience": 0.8371749650415912,
+        "position_sizing": 0.05386262432461871,
+        "regime_sensitivity": 0.604853541970715,
+        "memory_length": 0.0,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "6896a49a",
+        "1f0ce380"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volume 0.917->1.000",
+        "Gen31: take_profit_pct 0.000->0.149",
+        "Gen31: risk_appetite 0.165->0.169",
+        "Gen31: position_sizing 0.002->0.054"
+      ],
+      "fitness": -0.1569376741067186,
+      "birth_time": "2026-11-20T10:26:34.645373+00:00"
+    },
+    {
+      "id": "b31858d3",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.18254920222401916,
+        "weight_volume": 0.521805586304275,
+        "weight_volatility": 0.8168890098986378,
+        "weight_mean_reversion": 0.3360262737722048,
+        "weight_trend": 0.18912150027478922,
+        "entry_threshold": 0.19081572825902057,
+        "exit_threshold": 0.7620466081084556,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.11628838107137499,
+        "time_horizon": 0.29164657007799666,
+        "contrarian_bias": 0.0931383713102981,
+        "patience": 0.46573119387485473,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 0.6546030779281229,
+        "memory_length": 0.0,
+        "noise_filter": 0.6878340767221942
+      },
+      "parent_ids": [
+        "c250c980",
+        "fee730f3"
+      ],
+      "mutation_log": [
+        "Gen31: take_profit_pct 0.000->0.000"
+      ],
+      "fitness": 0.32051703957512373,
+      "birth_time": "2026-11-20T10:26:34.645404+00:00"
+    },
+    {
+      "id": "a0715738",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.4248496679318362,
+        "weight_volume": 0.8139141021135308,
+        "weight_volatility": 0.5944264411789261,
+        "weight_mean_reversion": 0.5365380780623941,
+        "weight_trend": 0.5859598825524117,
+        "entry_threshold": 0.22468077188459998,
+        "exit_threshold": 0.8644580810419706,
+        "stop_loss_pct": 0.9450949299933469,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.04891979913976485,
+        "time_horizon": 0.08897970685154763,
+        "contrarian_bias": 0.5681650925762657,
+        "patience": 0.3733935204888179,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 0.7084581027766614,
+        "memory_length": 0.5703937921479707,
+        "noise_filter": 0.3390726869542844
+      },
+      "parent_ids": [
+        "29bf9a0d",
+        "83dfce6d"
+      ],
+      "mutation_log": [],
+      "fitness": 0.3823997165650215,
+      "birth_time": "2026-11-20T10:26:34.645432+00:00"
+    },
+    {
+      "id": "20f73776",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.3339115985944747,
+        "weight_volume": 0.7431306753070067,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.5517078604847083,
+        "weight_trend": 0.21158156663600466,
+        "entry_threshold": 0.20872684246939652,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 0.889233181943797,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.12934861336991846,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.0,
+        "patience": 0.9058607086556835,
+        "position_sizing": 0.15010899454809132,
+        "regime_sensitivity": 0.9250209388154824,
+        "memory_length": 0.0,
+        "noise_filter": 0.39923273342706206
+      },
+      "parent_ids": [
+        "58f4c03b",
+        "ae8b9062"
+      ],
+      "mutation_log": [
+        "Gen31: risk_appetite 0.272->0.129",
+        "Gen31: position_sizing 0.000->0.150"
+      ],
+      "fitness": 0.33708897720950937,
+      "birth_time": "2026-11-20T10:26:34.645456+00:00"
+    },
+    {
+      "id": "66455036",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.11169191260968536,
+        "weight_volume": 0.7431306753070067,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.6492984139015875,
+        "weight_trend": 0.18912150027478922,
+        "entry_threshold": 0.17951283226815817,
+        "exit_threshold": 1.0,
+        "stop_loss_pct": 0.9795347967173815,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.0,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.3202252030604166,
+        "patience": 0.3797797136134333,
+        "position_sizing": 0.07567796406643791,
+        "regime_sensitivity": 0.5889260475346496,
+        "memory_length": 0.0,
+        "noise_filter": 0.39923273342706206
+      },
+      "parent_ids": [
+        "6f56575e",
+        "e0e98486"
+      ],
+      "mutation_log": [
+        "Gen31: exit_threshold 0.826->1.000",
+        "Gen31: stop_loss_pct 0.970->0.980"
+      ],
+      "fitness": 0.26691276298821615,
+      "birth_time": "2026-11-20T10:26:34.645484+00:00"
+    },
+    {
+      "id": "cabeebf6",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.18254920222401916,
+        "weight_volume": 0.521805586304275,
+        "weight_volatility": 0.6175986621460143,
+        "weight_mean_reversion": 0.5946180690728917,
+        "weight_trend": 0.22038846327126144,
+        "entry_threshold": 0.3368817037423863,
+        "exit_threshold": 0.7620466081084556,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.09201194831222428,
+        "time_horizon": 0.22885787509723327,
+        "contrarian_bias": 0.5681650925762657,
+        "patience": 0.7867856544551246,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.5889260475346496,
+        "memory_length": 0.0,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "fee730f3",
+        "dbabaebd"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volatility 0.563->0.618"
+      ],
+      "fitness": 0.2522595053211071,
+      "birth_time": "2026-11-20T10:26:34.645511+00:00"
+    },
+    {
+      "id": "001faa8f",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.3339115985944747,
+        "weight_volume": 0.8336455102689837,
+        "weight_volatility": 0.5383867446878849,
+        "weight_mean_reversion": 0.2556662224849834,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.04324795421649425,
+        "exit_threshold": 1.0,
+        "stop_loss_pct": 0.9080714082157266,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.09201194831222428,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.2717941519060598,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 0.5538144730144859,
+        "memory_length": 0.5795275441491469,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "976a3ccf",
+        "2eaccb80"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volume 0.726->0.834",
+        "Gen31: weight_mean_reversion 0.241->0.256",
+        "Gen31: memory_length 0.570->0.580"
+      ],
+      "fitness": 0.0761007783695288,
+      "birth_time": "2026-11-20T10:26:34.645537+00:00"
+    },
+    {
+      "id": "8d983eaa",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.3077012917706954,
+        "weight_volume": 0.6183487964771388,
+        "weight_volatility": 0.36712460904050526,
+        "weight_mean_reversion": 0.3360262737722048,
+        "weight_trend": 0.27291999471589395,
+        "entry_threshold": 0.35386294712271615,
+        "exit_threshold": 1.0,
+        "stop_loss_pct": 0.9761767638243187,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.11628838107137499,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.0931383713102981,
+        "patience": 0.7867856544551246,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 0.5889260475346496,
+        "memory_length": 0.0,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "fee730f3",
+        "dbabaebd"
+      ],
+      "mutation_log": [
+        "Gen31: weight_price_momentum 0.334->0.308",
+        "Gen31: weight_trend 0.189->0.273",
+        "Gen31: entry_threshold 0.337->0.354"
+      ],
+      "fitness": 0.2973924437479256,
+      "birth_time": "2026-11-20T10:26:34.645566+00:00"
+    },
+    {
+      "id": "1df0db3a",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.3339115985944747,
+        "weight_volume": 0.7284275006964822,
+        "weight_volatility": 0.07230920598897134,
+        "weight_mean_reversion": 0.5365380780623941,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.1704412993846471,
+        "exit_threshold": 1.0,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.1668284365353958,
+        "risk_appetite": 0.04891979913976485,
+        "time_horizon": 0.26970893128817247,
+        "contrarian_bias": 0.6030632891092625,
+        "patience": 0.9892244655954198,
+        "position_sizing": 0.018397889869684606,
+        "regime_sensitivity": 0.7084581027766614,
+        "memory_length": 0.28045142369288445,
+        "noise_filter": 0.3390726869542844
+      },
+      "parent_ids": [
+        "bb9dfa17",
+        "29bf9a0d"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volatility 0.106->0.072",
+        "Gen31: take_profit_pct 0.000->0.167",
+        "Gen31: position_sizing 0.000->0.018"
+      ],
+      "fitness": -0.2504099002062112,
+      "birth_time": "2026-11-20T10:26:34.645595+00:00"
+    },
+    {
+      "id": "55b599be",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.3339115985944747,
+        "weight_volume": 0.8139141021135308,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.5946180690728917,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.1704412993846471,
+        "exit_threshold": 0.8657839216005717,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.0,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.5681650925762657,
+        "patience": 0.9228575421653479,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.604853541970715,
+        "memory_length": 0.19025842334586213,
+        "noise_filter": 0.39923273342706206
+      },
+      "parent_ids": [
+        "e0e98486",
+        "2eaccb80"
+      ],
+      "mutation_log": [
+        "Gen31: patience 0.917->0.923"
+      ],
+      "fitness": 0.2681427127904721,
+      "birth_time": "2026-11-20T10:26:34.645624+00:00"
+    },
+    {
+      "id": "00259891",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.4597677004775893,
+        "weight_volume": 0.7275327953616402,
+        "weight_volatility": 0.10627183441487786,
+        "weight_mean_reversion": 0.5365380780623941,
+        "weight_trend": 0.673740893781841,
+        "entry_threshold": 0.005468956859148055,
+        "exit_threshold": 0.7201314943692415,
+        "stop_loss_pct": 0.9982088604047691,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.04891979913976485,
+        "time_horizon": 0.2153535965588922,
+        "contrarian_bias": 0.5681650925762657,
+        "patience": 1.0,
+        "position_sizing": 0.08837181610484299,
+        "regime_sensitivity": 0.5538144730144859,
+        "memory_length": 0.5524819694534879,
+        "noise_filter": 0.315639350468098
+      },
+      "parent_ids": [
+        "ed63e145",
+        "9db5275f"
+      ],
+      "mutation_log": [
+        "Gen31: entry_threshold 0.096->0.005",
+        "Gen31: stop_loss_pct 0.970->0.998",
+        "Gen31: memory_length 0.570->0.552"
+      ],
+      "fitness": 0.0943582721419107,
+      "birth_time": "2026-11-20T10:26:34.645649+00:00"
+    },
+    {
+      "id": "dd0b2e60",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.7431306753070067,
+        "weight_volatility": 0.3692734964611993,
+        "weight_mean_reversion": 0.5946180690728917,
+        "weight_trend": 0.22038846327126144,
+        "entry_threshold": 0.1704412993846471,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 0.9224069296006845,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.09201194831222428,
+        "time_horizon": 0.4418913028448316,
+        "contrarian_bias": 0.6030632891092625,
+        "patience": 0.7867856544551246,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 0.604853541970715,
+        "memory_length": 0.0,
+        "noise_filter": 0.549706299777638
+      },
+      "parent_ids": [
+        "14f150e2",
+        "dbabaebd"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volatility 0.367->0.369",
+        "Gen31: stop_loss_pct 0.976->0.922",
+        "Gen31: take_profit_pct 0.000->0.000",
+        "Gen31: time_horizon 0.259->0.442"
+      ],
+      "fitness": -0.07839410145230039,
+      "birth_time": "2026-11-20T10:26:34.645678+00:00"
+    },
+    {
+      "id": "9030f4a6",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.7275327953616402,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.6492984139015875,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.13084105759977313,
+        "exit_threshold": 0.7201314943692415,
+        "stop_loss_pct": 0.889233181943797,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.040222354931063346,
+        "time_horizon": 0.18638526634990488,
+        "contrarian_bias": 0.5681650925762657,
+        "patience": 0.3733935204888179,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 0.604853541970715,
+        "memory_length": 0.0,
+        "noise_filter": 0.3584089928839113
+      },
+      "parent_ids": [
+        "83dfce6d",
+        "ed63e145"
+      ],
+      "mutation_log": [
+        "Gen31: entry_threshold 0.096->0.131",
+        "Gen31: risk_appetite 0.000->0.040",
+        "Gen31: noise_filter 0.316->0.358"
+      ],
+      "fitness": 0.26816607377354584,
+      "birth_time": "2026-11-20T10:26:34.645709+00:00"
+    },
+    {
+      "id": "c763dbcc",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.3339115985944747,
+        "weight_volume": 0.7284275006964822,
+        "weight_volatility": 0.058459957104637895,
+        "weight_mean_reversion": 0.4776048023466535,
+        "weight_trend": 0.673740893781841,
+        "entry_threshold": 0.1704412993846471,
+        "exit_threshold": 1.0,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.0,
+        "time_horizon": 0.20882774670150894,
+        "contrarian_bias": 0.5681650925762657,
+        "patience": 0.7089987694708821,
+        "position_sizing": 0.08837181610484299,
+        "regime_sensitivity": 0.7726893649102694,
+        "memory_length": 0.28045142369288445,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "72c5a50b",
+        "bb9dfa17"
+      ],
+      "mutation_log": [
+        "Gen31: weight_mean_reversion 0.537->0.478",
+        "Gen31: risk_appetite 0.049->0.000",
+        "Gen31: time_horizon 0.270->0.209",
+        "Gen31: patience 0.906->0.709"
+      ],
+      "fitness": 0.1623934080185709,
+      "birth_time": "2026-11-20T10:26:34.645738+00:00"
+    },
+    {
+      "id": "6a1ab7bd",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.18254920222401916,
+        "weight_volume": 0.6070291407735665,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.3818741356072112,
+        "weight_trend": 0.21158156663600466,
+        "entry_threshold": 0.17951283226815817,
+        "exit_threshold": 0.8953290904938687,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.08719626423687221,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.0931383713102981,
+        "patience": 0.46573119387485473,
+        "position_sizing": 0.046188313419058186,
+        "regime_sensitivity": 0.5889260475346496,
+        "memory_length": 0.19025842334586213,
+        "noise_filter": 0.5202583344586655
+      },
+      "parent_ids": [
+        "6f56575e",
+        "968684b2"
+      ],
+      "mutation_log": [
+        "Gen31: stop_loss_pct 1.000->1.000"
+      ],
+      "fitness": 0.3654922341252485,
+      "birth_time": "2026-11-20T10:26:34.645768+00:00"
+    },
+    {
+      "id": "0fc43d00",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.6500402562763863,
+        "weight_volatility": 0.5832470204322342,
+        "weight_mean_reversion": 0.41028897473338305,
+        "weight_trend": 0.18912150027478922,
+        "entry_threshold": 0.095790918011943,
+        "exit_threshold": 0.7201314943692415,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.26361437448068326,
+        "time_horizon": 0.18638526634990488,
+        "contrarian_bias": 0.0931383713102981,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.604853541970715,
+        "memory_length": 0.0,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "6896a49a",
+        "ed63e145"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volume 0.728->0.650",
+        "Gen31: stop_loss_pct 0.889->1.000",
+        "Gen31: take_profit_pct 0.000->0.000"
+      ],
+      "fitness": 0.3581409185053098,
+      "birth_time": "2026-11-20T10:26:34.645817+00:00"
+    },
+    {
+      "id": "2f35363e",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.33494549887071484,
+        "weight_volume": 0.6579272363657327,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.614511738857258,
+        "weight_trend": 0.21158156663600466,
+        "entry_threshold": 0.22662044576900314,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 0.9178807037481482,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.34667378466497745,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.6030632891092625,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.06123737588734968,
+        "regime_sensitivity": 0.9520269412924307,
+        "memory_length": 0.14258832918855258,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "0e563be1",
+        "f6ed7ad1"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volume 0.743->0.658",
+        "Gen31: weight_mean_reversion 0.649->0.615",
+        "Gen31: position_sizing 0.046->0.061",
+        "Gen31: regime_sensitivity 0.925->0.952",
+        "Gen31: memory_length 0.190->0.143"
+      ],
+      "fitness": 0.1729897935186994,
+      "birth_time": "2026-11-20T10:26:34.645848+00:00"
+    },
+    {
+      "id": "79f216e7",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.26916602205200657,
+        "weight_volume": 0.7431306753070067,
+        "weight_volatility": 0.5944264411789261,
+        "weight_mean_reversion": 0.5508398565430793,
+        "weight_trend": 0.21158156663600466,
+        "entry_threshold": 0.1704412993846471,
+        "exit_threshold": 0.9512177759947844,
+        "stop_loss_pct": 0.889233181943797,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.01894096495432241,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.0,
+        "patience": 0.3733935204888179,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 0.9250209388154824,
+        "memory_length": 0.0,
+        "noise_filter": 0.6878340767221942
+      },
+      "parent_ids": [
+        "58f4c03b",
+        "83dfce6d"
+      ],
+      "mutation_log": [
+        "Gen31: weight_mean_reversion 0.537->0.551",
+        "Gen31: risk_appetite 0.000->0.019"
+      ],
+      "fitness": 0.38261006047174106,
+      "birth_time": "2026-11-20T10:26:34.645881+00:00"
+    },
+    {
+      "id": "446be763",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.6521036264659444,
+        "weight_volatility": 0.5956216210630895,
+        "weight_mean_reversion": 0.5365380780623941,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.12888343027756918,
+        "exit_threshold": 1.0,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.09201194831222428,
+        "time_horizon": 0.43237859948367036,
+        "contrarian_bias": 0.45722989574884454,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.604853541970715,
+        "memory_length": 0.19025842334586213,
+        "noise_filter": 0.655460008131599
+      },
+      "parent_ids": [
+        "b50599d0",
+        "1f0ce380"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volatility 0.520->0.596"
+      ],
+      "fitness": 0.2093563038021479,
+      "birth_time": "2026-11-20T10:26:34.645909+00:00"
+    },
+    {
+      "id": "749a0c41",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.7431306753070067,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.5365380780623941,
+        "weight_trend": 0.673740893781841,
+        "entry_threshold": 0.0,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 0.9178807037481482,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.11075036258940375,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.5515496975921776,
+        "patience": 0.9170495285136769,
+        "position_sizing": 0.002470549226853476,
+        "regime_sensitivity": 0.5538144730144859,
+        "memory_length": 0.5703937921479707,
+        "noise_filter": 0.49600265667312393
+      },
+      "parent_ids": [
+        "0e563be1",
+        "9db5275f"
+      ],
+      "mutation_log": [
+        "Gen31: entry_threshold 0.105->0.000",
+        "Gen31: contrarian_bias 0.568->0.552",
+        "Gen31: noise_filter 0.480->0.496"
+      ],
+      "fitness": 0.12593877479744878,
+      "birth_time": "2026-11-20T10:26:34.645935+00:00"
+    },
+    {
+      "id": "6161acc9",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.4248496679318362,
+        "weight_volume": 0.7275327953616402,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.5365380780623941,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.095790918011943,
+        "exit_threshold": 0.823213704602787,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.26361437448068326,
+        "time_horizon": 0.08897970685154763,
+        "contrarian_bias": 0.6030632891092625,
+        "patience": 0.9892244655954198,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 0.604853541970715,
+        "memory_length": 0.5703937921479707,
+        "noise_filter": 0.3390726869542844
+      },
+      "parent_ids": [
+        "ed63e145",
+        "29bf9a0d"
+      ],
+      "mutation_log": [
+        "Gen31: exit_threshold 0.864->0.823"
+      ],
+      "fitness": 0.23446261065556287,
+      "birth_time": "2026-11-20T10:26:34.645967+00:00"
+    },
+    {
+      "id": "d74ac1c3",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.3339115985944747,
+        "weight_volume": 0.6183487964771388,
+        "weight_volatility": 0.30560591137766385,
+        "weight_mean_reversion": 0.5946180690728917,
+        "weight_trend": 0.8766934455038782,
+        "entry_threshold": 0.09587665182923572,
+        "exit_threshold": 1.0,
+        "stop_loss_pct": 0.9700528982374441,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.3347195698617996,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.5681650925762657,
+        "patience": 0.7867856544551246,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 1.0,
+        "memory_length": 0.19025842334586213,
+        "noise_filter": 0.549706299777638
+      },
+      "parent_ids": [
+        "e6a64123",
+        "dbabaebd"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volatility 0.367->0.306",
+        "Gen31: weight_trend 0.515->0.877",
+        "Gen31: exit_threshold 1.000->1.000",
+        "Gen31: risk_appetite 0.375->0.335",
+        "Gen31: position_sizing 0.002->0.000"
+      ],
+      "fitness": -0.002974136134217098,
+      "birth_time": "2026-11-20T10:26:34.645993+00:00"
+    },
+    {
+      "id": "0f76f028",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.21568921378037142,
+        "weight_volume": 0.521805586304275,
+        "weight_volatility": 0.8168890098986378,
+        "weight_mean_reversion": 0.6492984139015875,
+        "weight_trend": 0.510566734850875,
+        "entry_threshold": 0.1704412993846471,
+        "exit_threshold": 0.8953290904938687,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.11628838107137499,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.0931383713102981,
+        "patience": 1.0,
+        "position_sizing": 0.13537488766044006,
+        "regime_sensitivity": 0.6546030779281229,
+        "memory_length": 0.19025842334586213,
+        "noise_filter": 0.6878340767221942
+      },
+      "parent_ids": [
+        "c250c980",
+        "e0e98486"
+      ],
+      "mutation_log": [
+        "Gen31: weight_trend 0.551->0.511",
+        "Gen31: patience 0.917->1.000",
+        "Gen31: position_sizing 0.046->0.135"
+      ],
+      "fitness": 0.08776689240705593,
+      "birth_time": "2026-11-20T10:26:34.646027+00:00"
+    },
+    {
+      "id": "218866cb",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.005786001623129033,
+        "weight_volume": 0.6183487964771388,
+        "weight_volatility": 0.3267228260188913,
+        "weight_mean_reversion": 0.5365380780623941,
+        "weight_trend": 0.673740893781841,
+        "entry_threshold": 0.22704841529067232,
+        "exit_threshold": 0.8657839216005717,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.27140178306669555,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.42646409693709103,
+        "patience": 0.3932200093261293,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 0.5538144730144859,
+        "memory_length": 0.058034984796052354,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "72c5a50b",
+        "dbb0d739"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volatility 0.594->0.327",
+        "Gen31: contrarian_bias 0.568->0.426",
+        "Gen31: patience 0.457->0.393",
+        "Gen31: position_sizing 0.088->0.000"
+      ],
+      "fitness": 0.37736448519044574,
+      "birth_time": "2026-11-20T10:26:34.646056+00:00"
+    },
+    {
+      "id": "acb4d27e",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.7431306753070067,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.6492984139015875,
+        "weight_trend": 0.21158156663600466,
+        "entry_threshold": 0.18384351827239456,
+        "exit_threshold": 0.8953290904938687,
+        "stop_loss_pct": 0.8436730059301225,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.2889388989675011,
+        "time_horizon": 0.18638526634990488,
+        "contrarian_bias": 0.0931383713102981,
+        "patience": 0.46573119387485473,
+        "position_sizing": 0.046188313419058186,
+        "regime_sensitivity": 1.0,
+        "memory_length": 0.4173832462389416,
+        "noise_filter": 0.39923273342706206
+      },
+      "parent_ids": [
+        "968684b2",
+        "ed63e145"
+      ],
+      "mutation_log": [
+        "Gen31: stop_loss_pct 1.000->0.844",
+        "Gen31: risk_appetite 0.264->0.289",
+        "Gen31: regime_sensitivity 0.955->1.000",
+        "Gen31: memory_length 0.190->0.417"
+      ],
+      "fitness": 0.32598749157716894,
+      "birth_time": "2026-11-20T10:26:34.646087+00:00"
+    },
+    {
+      "id": "910621a0",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.20714394880151468,
+        "weight_volume": 0.521805586304275,
+        "weight_volatility": 0.5632754253620776,
+        "weight_mean_reversion": 0.5365380780623941,
+        "weight_trend": 0.21158156663600466,
+        "entry_threshold": 0.1704412993846471,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 0.9868722328283251,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.32997576117513644,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.6030632891092625,
+        "patience": 0.9924572470412056,
+        "position_sizing": 0.046188313419058186,
+        "regime_sensitivity": 0.9250209388154824,
+        "memory_length": 0.0,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "46034a7f",
+        "af9766eb"
+      ],
+      "mutation_log": [],
+      "fitness": 0.19500166251387038,
+      "birth_time": "2026-11-20T10:26:34.646119+00:00"
+    },
+    {
+      "id": "04a857d6",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.18254920222401916,
+        "weight_volume": 0.5346145927704947,
+        "weight_volatility": 0.058459957104637895,
+        "weight_mean_reversion": 0.5365380780623941,
+        "weight_trend": 0.21158156663600466,
+        "entry_threshold": 0.18384351827239456,
+        "exit_threshold": 0.8953290904938687,
+        "stop_loss_pct": 1.0,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.0,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.0931383713102981,
+        "patience": 0.46573119387485473,
+        "position_sizing": 0.08837181610484299,
+        "regime_sensitivity": 0.5538144730144859,
+        "memory_length": 0.058034984796052354,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "968684b2",
+        "72c5a50b"
+      ],
+      "mutation_log": [
+        "Gen31: weight_volume 0.618->0.535",
+        "Gen31: risk_appetite 0.049->0.000"
+      ],
+      "fitness": 0.33778719061704165,
+      "birth_time": "2026-11-20T10:26:34.646143+00:00"
+    },
+    {
+      "id": "1e905a41",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.23199968522732572,
+        "weight_volume": 0.5170827186299127,
+        "weight_volatility": 0.10627183441487786,
+        "weight_mean_reversion": 0.6492984139015875,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.10478854888923893,
+        "exit_threshold": 0.8264731724172388,
+        "stop_loss_pct": 0.9792242000241475,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.3750842678376531,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.1708983083601187,
+        "patience": 0.9058607086556835,
+        "position_sizing": 0.08837181610484299,
+        "regime_sensitivity": 0.7726893649102694,
+        "memory_length": 0.19025842334586213,
+        "noise_filter": 0.4801171221372189
+      },
+      "parent_ids": [
+        "868c9067",
+        "e6a64123"
+      ],
+      "mutation_log": [
+        "Gen31: stop_loss_pct 0.960->0.979",
+        "Gen31: contrarian_bias 0.119->0.171"
+      ],
+      "fitness": 0.3364858726614812,
+      "birth_time": "2026-11-20T10:26:34.646171+00:00"
+    },
+    {
+      "id": "cb14af63",
+      "generation": 31,
+      "genes": {
+        "weight_price_momentum": 0.23199968522732572,
+        "weight_volume": 0.6521036264659444,
+        "weight_volatility": 0.41936533013797994,
+        "weight_mean_reversion": 0.24147218425917533,
+        "weight_trend": 0.5152483656896213,
+        "entry_threshold": 0.17531970784294326,
+        "exit_threshold": 1.0,
+        "stop_loss_pct": 0.9825689839051276,
+        "take_profit_pct": 0.0,
+        "risk_appetite": 0.14657663945680136,
+        "time_horizon": 0.2587843361201322,
+        "contrarian_bias": 0.26815491133936054,
+        "patience": 0.9355816217309086,
+        "position_sizing": 0.0,
+        "regime_sensitivity": 0.7726893649102694,
+        "memory_length": 0.19025842334586213,
+        "noise_filter": 0.655460008131599
+      },
+      "parent_ids": [
+        "976a3ccf",
+        "b50599d0"
+      ],
+      "mutation_log": [
+        "Gen31: stop_loss_pct 1.000->0.983",
+        "Gen31: contrarian_bias 0.272->0.268",
+        "Gen31: patience 0.917->0.936"
+      ],
+      "fitness": 0.1265617453816427,
+      "birth_time": "2026-11-20T10:26:34.646198+00:00"
+    }
+  ]
+}
